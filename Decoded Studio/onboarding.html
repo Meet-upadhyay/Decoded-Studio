@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complete Your Profile – Decoded Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { background: var(--peach-light); display:flex; align-items:center; justify-content:center; min-height:100vh; }
+    .onboarding-card { background:#fff; padding:2.5rem; border-radius:24px; max-width:640px; width:90%; box-shadow:0 14px 32px rgba(0,0,0,.12); }
+    .onboarding-card h2 { margin-bottom:1.5rem; }
+    .form-group { margin-bottom:1.2rem; }
+    .form-group label { display:block; margin-bottom:.4rem; font-weight:600; }
+    .form-group input, .form-group select, .form-group textarea { width:100%; padding:.8rem 1rem; border:1px solid #ccc; border-radius:12px; font-family:'Poppins',sans-serif; }
+    .form-group input[type=file] { padding:.4rem; }
+    .btn-next { background:#232323; color:#fff; border:none; padding:.9rem 2rem; border-radius:50px; cursor:pointer; font-weight:600; width:100%; margin-top:1rem; }
+  </style>
+</head>
+<body>
+
+<form id="onboardingForm" class="onboarding-card">
+  <h2>Tell us about your business</h2>
+
+  <div class="form-group">
+    <label>Display Name *</label>
+    <input type="text" id="displayName" required>
+  </div>
+
+  <div class="form-group">
+    <label>Business Name *</label>
+    <input type="text" id="businessName" required>
+  </div>
+
+  <div class="form-group">
+    <label>Industry Type *</label>
+    <select id="industry" required>
+      <option value="">Select</option>
+      <option>Fitness Coach</option>
+      <option>Photographer</option>
+      <option>Event Planner</option>
+      <option>Travel Agency</option>
+      <option>Micro Influencer</option>
+      <option>Other</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>GST Number (optional)</label>
+    <input type="text" id="gst" placeholder="22AAAAA0000A1Z5">
+  </div>
+
+  <div class="form-group">
+    <label>Website / Social Link</label>
+    <input type="url" id="website" placeholder="https://instagram.com/xyz">
+  </div>
+
+  <div class="form-group">
+    <label>Describe your products/services *</label>
+    <textarea id="products" rows="3" required></textarea>
+  </div>
+
+  <div class="form-group">
+    <label>Profile Picture</label>
+    <input type="file" id="profilePic" accept="image/*">
+  </div>
+
+  <button type="submit" class="btn-next">Save & Choose Plan →</button>
+</form>
+
+<script type="module" src="onboarding.js"></script>
+</body>
+</html>
